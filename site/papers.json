@@ -1,0 +1,511 @@
+{
+  "categories": [
+    {
+      "name": "Teleoperation",
+      "papers": [
+        {
+          "year": 2025,
+          "authors": "Liu, Jason Jingzhou, et al.",
+          "title": "Factr: Force-attending curriculum training for contact-rich policy learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2502.17432"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Wang, C., Shi, H., Wang, W., Zhang, R., Fei-Fei, L., & Liu, C. K.",
+          "title": "Dexcap: Scalable and portable mocap data collection system for dexterous manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2403.07788"
+            },
+            {
+              "label": "Website",
+              "url": "https://dex-cap.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Qin, Y., Yang, W., Huang, B., Van Wyk, K., Su, H., Wang, X., ... & Fox, D.",
+          "title": "Anyteleop: A general vision-based dexterous robot arm-hand teleoperation system",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2307.04577"
+            },
+            {
+              "label": "Website",
+              "url": "https://yzqin.github.io/anyteleop/"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Arunachalam, S. P., Güzey, I., Chintala, S., & Pinto, L.",
+          "title": "Holo-dex: Teaching dexterity with immersive mixed reality",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2210.06463"
+            },
+            {
+              "label": "Website",
+              "url": "https://holo-dex.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2020,
+          "authors": "Handa, A., Van Wyk, K., Yang, W., Liang, J., Chao, Y. W., Wan, Q., ... & Fox, D.",
+          "title": "Dexpilot: Vision-based teleoperation of dexterous robotic hand-arm system",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/1910.03135"
+            },
+            {
+              "label": "Website",
+              "url": "https://sites.google.com/view/dex-pilot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "year": 2024,
+          "authors": "Ankile, L., Simeonov, A., Shenfeld, I., Torne, M., & Agrawal, P.",
+          "title": "From Imitation to Refinement--Residual RL for Precise Assembly",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2407.16677"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Learning From Human",
+      "papers": [
+        {
+          "year": 2025,
+          "authors": "Qiu, R. Z., Yang, S., Cheng, X., Chawla, C., Li, J., He, T., ... & Wang, X.",
+          "title": "Humanoid Policy~ Human Policy",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2503.13441"
+            },
+            {
+              "label": "Website",
+              "url": "https://human-as-robot.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Kareer, S., Patel, D., Punamiya, R., Mathur, P., Cheng, S., Wang, C., ... & Xu, D.",
+          "title": "Egomimic: Scaling imitation learning via egocentric video",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2410.24221"
+            },
+            {
+              "label": "Website",
+              "url": "https://egomimic.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "authors": "Shaw, K., Bahl, S., & Pathak, D.",
+          "title": "Videodex: Learning dexterity from internet videos",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2212.04498"
+            },
+            {
+              "label": "Website",
+              "url": "https://video-dex.github.io"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sim2Real",
+      "papers": [
+        {
+          "year": 2025,
+          "authors": "Maddukuri, A., Jiang, Z., Chen, L. Y., Nasiriany, S., Xie, Y., Fang, Y., ... & Zhu, Y.",
+          "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://co-training.github.io/resources/paper.pdf"
+            },
+            {
+              "label": "Website",
+              "url": "https://co-training.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Lin, T., Sachdev, K., Fan, L., Malik, J., & Zhu, Y.",
+          "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2502.20396"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Huang, B., Chen, Y., Wang, T., Qin, Y., Yang, Y., Atanasov, N., & Wang, X.",
+          "title": "Dynamic handover: Throw and catch with bimanual hands",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/pdf/2309.05655"
+            },
+            {
+              "label": "Website",
+              "url": "https://binghao-huang.github.io/dynamic_handover/"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "",
+          "title": "Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2301.04195"
+            },
+            {
+              "label": "Website",
+              "url": "https://isaac-orbit.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Chen, T., Tippur, M., Wu, S., Kumar, V., Adelson, E., & Agrawal, P.",
+          "title": "Visual dexterity: In-hand reorientation of novel and complex object shapes",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2211.11744"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hardware System",
+      "papers": [
+        {
+          "year": 2024,
+          "authors": "Chi, C., Xu, Z., Pan, C., Cousineau, E., Burchfiel, B., Feng, S., Tedrake, R., & Song, S.",
+          "title": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2402.10329"
+            },
+            {
+              "label": "Website",
+              "url": "https://umi-gripper.github.io"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Romero, B., Fang, H. S., Agrawal, P., & Adelson, E.",
+          "title": "Eyesight hand: Design of a fully-actuated dexterous robot hand with integrated vision-based tactile sensors and compliant actuation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2410.06440"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Mannam, P., Shaw, K., Bauer, D., Oh, J., Pathak, D., & Pollard, N.",
+          "title": "Designing anthropomorphic soft hands through interaction",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/pdf/2306.04784"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Shaw, K., Agarwal, A., & Pathak, D.",
+          "title": "Leap hand: Low-cost, efficient, and anthropomorphic hand for robot learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2309.06440"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "authors": "Kim, U., Jung, D., Jeong, H., Park, J., Jung, H. M., Cheong, J., ... & Park, C.",
+          "title": "Integrated linkage-driven dexterous anthropomorphic robotic hand",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://www.nature.com/articles/s41467-021-27261-0.pdf"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "authors": "Bridgwater, L. B., Ihrke, C. A., Diftler, M. A., Abdallah, M. E., Radford, N. A., Rogers, J. M., ... & Linn, D. M.",
+          "title": "The robonaut 2 hand-designed to do work with tools",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://ieeexplore.ieee.org/abstract/document/6224772/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactile Sensing",
+      "papers": [
+        {
+          "year": 2026,
+          "authors": "Zhang, Z., Ma, J., Yang, X., Wen, X., Zhang, Y., Li, B., Qin, Y., Liu, J., Zhao, C., Kang, L., Hong, H., Yin, Z., Torr, P., Su, H., Zhang, R., & Ma, D.",
+          "title": "TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2601.20239"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Li, J., Wu, T., Zhang, J., Chen, Z., Jin, H., Wu, M., ... & Dong, H.",
+          "title": "Adaptive Visuo-Tactile Fusion with Predictive Force Attention for Dexterous Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2505.13982"
+            },
+            {
+              "label": "Website",
+              "url": "https://adaptac-dex.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Wu, Q., Wang, H., Zhou, J., Xiong, X., & Lou, Y.",
+          "title": "TARS: Tactile Affordance in Robot Synesthesia for Dexterous Manipulation",
+          "links": [
+            {
+              "label": "Paper",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10766612"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Wu, T., Li, J., Zhang, J., Wu, M., & Dong, H.",
+          "title": "Canonical representation and force-based pretraining of 3d tactile for dexterous visuo-tactile policy learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2409.17549"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "authors": "Dong, S., Jha, D. K., Romeres, D., Kim, S., Nikovski, D., & Rodriguez, A.",
+          "title": "Tactile-rl for insertion: Generalization to objects of unknown geometry",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/pdf/2104.01167"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VLA",
+      "papers": [
+        {
+          "year": 2024,
+          "authors": "Kim, M. J., Pertsch, K., Karamcheti, S., Xiao, T., Balakrishna, A., Nair, S., ... & Finn, C.",
+          "title": "Openvla: An open-source vision-language-action model",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2406.09246"
+            },
+            {
+              "label": "Website",
+              "url": "https://openvla.github.io/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Compliance and Force Control",
+      "papers": [
+        {
+          "year": 2026,
+          "authors": "Shi, H., Hu, S., Hou, Y., Wang, W., Liu, K., & Song, S.",
+          "title": "Minimalist Compliance Control",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2603.00913"
+            },
+            {
+              "label": "Website",
+              "url": "https://minimalist-compliance-control.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "authors": "Fang, H., Tang, S., Mei, M., Qin, H., He, Z., Chen, J., Feng, Y., Wang, C., Liu, W., He, Z., Lu, C., & Wang, S.",
+          "title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2602.22088"
+            },
+            {
+              "label": "Website",
+              "url": "https://force-policy.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Margolis, G. B., Wang, M., Fey, N., & Agrawal, P.",
+          "title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2510.17792"
+            },
+            {
+              "label": "Website",
+              "url": "https://gmargo11.github.io/softmimic/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Zhi, P., Li, P., Yin, J., Jia, B., & Huang, S.",
+          "title": "Learning a Unified Policy for Position and Force Control in Legged Loco-Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2505.20829"
+            },
+            {
+              "label": "Website",
+              "url": "https://unified-force.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Chen, W., Xue, H., Wang, Y., Zhou, F., Lv, J., Jin, Y., Tang, S., Wen, C., & Lu, C.",
+          "title": "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy with Structural Slow-Fast Learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2512.10946"
+            },
+            {
+              "label": "Website",
+              "url": "https://implicit-rdp.github.io"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Hou, Y., Liu, Z., Chi, C., Cousineau, E., Kuppuswamy, N., Feng, S., Burchfiel, B., & Song, S.",
+          "title": "Adaptive Compliance Policy: Learning Approximate Compliance for Diffusion Guided Control",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2410.09309"
+            },
+            {
+              "label": "Website",
+              "url": "https://adaptive-compliance.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "He, Z., Fang, H., Chen, J., Fang, H. S., & Lu, C.",
+          "title": "FoAR: Force-Aware Reactive Policy for Contact-Rich Robotic Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2411.15753"
+            },
+            {
+              "label": "Website",
+              "url": "https://tonyfang.net/FoAR/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cool Idea",
+      "papers": [
+        {
+          "year": 2023,
+          "authors": "Zakka, K., Wu, P., Smith, L., Gileadi, N., Howell, T., Peng, X. B., ... & Abbeel, P.",
+          "title": "Robopianist: Dexterous piano playing with deep reinforcement learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2304.04150"
+            },
+            {
+              "label": "Code",
+              "url": "https://kzakka.com/robopianist/"
+            },
+            {
+              "label": "Website",
+              "url": "https://github.com/google-research/robopianist"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
