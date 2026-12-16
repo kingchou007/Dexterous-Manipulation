@@ -1,4 +1,6 @@
 // Renders the paper list from papers.json. To add a paper, edit papers.json only.
+// metrics.json (GitHub stars and citation counts) is written at deploy time by
+// scripts/fetch_metrics.py; when it or a single count is missing, nothing is shown.
 (function () {
   "use strict";
 
@@ -19,6 +21,26 @@
 
   function slug(name) {
     return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+
+  // Keys into metrics.json; keep in step with scripts/fetch_metrics.py.
+  function repoKey(url) {
+    var m = /^https?:\/\/github\.com\/([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/.exec(url);
+    return m ? (m[1] + "/" + m[2]).toLowerCase() : null;
+  }
+
+  function paperKey(paper) {
+    var links = paper.links || [];
+    for (var i = 0; i < links.length; i += 1) {
+      var m = /^https?:\/\/arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5})/.exec(links[i].url || "");
+      if (m) return "arxiv:" + m[1];
+    }
+    return paper.doi ? "doi:" + paper.doi.toLowerCase() : null;
+  }
+
+  function count(table, key) {
+    var value = table && key ? table[key] : null;
+    return typeof value === "number" && value >= 0 ? value : null;
   }
 
   function safeUrl(url) {
@@ -54,19 +76,19 @@
     if (pos < text.length) node.appendChild(document.createTextNode(text.slice(pos)));
   }
 
-  function renderPaper(paper, categoryName) {
+  function renderPaper(paper, categoryName, metrics) {
     var item = el("li", "paper");
-    item.appendChild(el("div", "year", String(paper.year)));
-
-    var body = el("div", "body");
     var title = el("h3", "title", paper.title);
-    body.appendChild(title);
+    item.appendChild(title);
 
+    var meta = el("p", "meta", String(paper.year));
     var authors = null;
     if (paper.authors) {
-      authors = el("p", "authors", paper.authors);
-      body.appendChild(authors);
+      meta.appendChild(document.createTextNode(" · "));
+      authors = el("span", null, paper.authors);
+      meta.appendChild(authors);
     }
+    item.appendChild(meta);
 
     var links = el("ul", "links");
     (paper.links || []).forEach(function (link) {
@@ -79,11 +101,21 @@
       a.setAttribute("aria-label", link.label + ": " + paper.title);
       var li = el("li");
       li.appendChild(a);
+      var stars = count(metrics.stars, repoKey(href));
+      if (stars !== null) {
+        var badge = el("span", "stat", " ★ " + stars.toLocaleString("en-US"));
+        badge.title = stars.toLocaleString("en-US") + " GitHub stars";
+        li.appendChild(badge);
+      }
       links.appendChild(li);
     });
-    if (links.children.length) body.appendChild(links);
-
-    item.appendChild(body);
+    var cited = count(metrics.citations, paperKey(paper));
+    if (cited) {
+      var citedItem = el("li", "stat", "Cited by " + cited.toLocaleString("en-US"));
+      citedItem.title = "Citation count from Semantic Scholar";
+      links.appendChild(citedItem);
+    }
+    if (links.children.length) item.appendChild(links);
 
     return {
       el: item,
@@ -91,11 +123,14 @@
       authorsEl: authors,
       title: paper.title,
       authors: paper.authors || "",
-      text: [paper.title, paper.authors, paper.year, categoryName].join(" ").toLowerCase()
+      // Link URLs are searchable too, so a project name that is not in the title still matches.
+      text: [paper.title, paper.authors, paper.year, categoryName]
+        .concat((paper.links || []).map(function (link) { return link.url; }))
+        .join(" ").toLowerCase()
     };
   }
 
-  function render(data) {
+  function render(data, metrics) {
     list.textContent = "";
     data.categories.forEach(function (category) {
       var id = slug(category.name);
@@ -109,7 +144,7 @@
 
       var ul = el("ul", "papers");
       var papers = category.papers.map(function (paper) {
-        var rendered = renderPaper(paper, category.name);
+        var rendered = renderPaper(paper, category.name, metrics);
         ul.appendChild(rendered.el);
         return rendered;
       });
@@ -189,13 +224,20 @@
     }
   });
 
+  var metricsRequest = fetch("metrics.json")
+    .then(function (response) { return response.ok ? response.json() : {}; })
+    .catch(function () { return {}; });
+
   fetch("papers.json")
     .then(function (response) {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
     })
     .then(function (data) {
-      render(data);
+      return metricsRequest.then(function (metrics) { return [data, metrics || {}]; });
+    })
+    .then(function (loaded) {
+      render(loaded[0], loaded[1]);
       // ?q=tactile opens the page with a search already applied.
       input.value = new URLSearchParams(location.search).get("q") || "";
       applyFilter();

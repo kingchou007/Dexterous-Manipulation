@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *" # daily refresh of GitHub stars and citation counts
 
 permissions:
   contents: read
@@ -19,7 +21,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Validate papers.json
-        run: python3 scripts/check_papers.py
+        run: python3 scripts/check_papers.py --readme
+      - name: Fetch GitHub stars and citation counts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/fetch_metrics.py --previous https://kingchou007.github.io/Dexterous-Manipulation/metrics.json
       - name: Upload site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5

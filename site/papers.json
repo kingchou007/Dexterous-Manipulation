@@ -4,6 +4,21 @@
       "name": "Teleoperation",
       "papers": [
         {
+          "year": 2026,
+          "authors": "Li, P., Chen, Z., Wu, Y., Wei, P., Li, Y., Wang, T., ... & Huang, S.",
+          "title": "Towards Human-level Dexterous Teleoperation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2607.11481"
+            },
+            {
+              "label": "Website",
+              "url": "https://bigai-dex.github.io/blog/teledexter/"
+            }
+          ]
+        },
+        {
           "year": 2025,
           "authors": "Liu, Jason Jingzhou, et al.",
           "title": "Factr: Force-attending curriculum training for contact-rich policy learning",
@@ -11,6 +26,14 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2502.17432"
+            },
+            {
+              "label": "Website",
+              "url": "https://jasonjzliu.com/factr/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/RaindragonD/FACTR"
             }
           ]
         },
@@ -26,6 +49,10 @@
             {
               "label": "Website",
               "url": "https://dex-cap.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/j96w/DexCap"
             }
           ]
         },
@@ -41,6 +68,10 @@
             {
               "label": "Website",
               "url": "https://yzqin.github.io/anyteleop/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/dexsuite/dex-retargeting"
             }
           ]
         },
@@ -56,6 +87,10 @@
             {
               "label": "Website",
               "url": "https://holo-dex.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/SridharPandian/Holo-Dex"
             }
           ]
         },
@@ -87,6 +122,33 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2407.16677"
+            },
+            {
+              "label": "Website",
+              "url": "https://residual-assembly.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/ankile/robust-rearrangement"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Petrenko, A., Allshire, A., State, G., Handa, A., & Makoviychuk, V.",
+          "title": "DexPBT: Scaling up Dexterous Manipulation for Hand-Arm Systems with Population Based Training",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2305.12127"
+            },
+            {
+              "label": "Website",
+              "url": "https://sites.google.com/view/dexpbt"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/isaac-sim/IsaacGymEnvs"
             }
           ]
         }
@@ -95,21 +157,6 @@
     {
       "name": "Learning From Human",
       "papers": [
-        {
-          "year": 2025,
-          "authors": "Qiu, R. Z., Yang, S., Cheng, X., Chawla, C., Li, J., He, T., ... & Wang, X.",
-          "title": "Humanoid Policy~ Human Policy",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2503.13441"
-            },
-            {
-              "label": "Website",
-              "url": "https://human-as-robot.github.io/"
-            }
-          ]
-        },
         {
           "year": 2024,
           "authors": "Kareer, S., Patel, D., Punamiya, R., Mathur, P., Cheng, S., Wang, C., ... & Xu, D.",
@@ -122,6 +169,10 @@
             {
               "label": "Website",
               "url": "https://egomimic.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/SimarKareer/EgoMimic"
             }
           ]
         },
@@ -146,13 +197,100 @@
       "name": "Sim2Real",
       "papers": [
         {
+          "year": 2026,
+          "authors": "Han, B., & Deng, J.",
+          "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2611.20202"
+            },
+            {
+              "label": "Website",
+              "url": "https://beininghan.github.io/DAPPT-web/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/princeton-vl/DAPPT"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "authors": "Yan, Q., Liu, Y., Sharma, A., Qi, H., Shi, G., & Liu, C. K.",
+          "title": "SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2611.10410"
+            },
+            {
+              "label": "Website",
+              "url": "https://simduoreal.github.io/"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "authors": "Kedia, K., Lum, T. G. W., Bohg, J., & Liu, C. K.",
+          "title": "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2602.16863"
+            },
+            {
+              "label": "Website",
+              "url": "https://simtoolreal.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/tylerlum/simtoolreal"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Singh, R., Van Wyk, K., Abbeel, P., Malik, J., Ratliff, N., & Handa, A.",
+          "title": "End-to-end RL Improves Dexterous Grasping Policies",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2509.16434"
+            },
+            {
+              "label": "Website",
+              "url": "https://e2e4robotics.com/"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "authors": "Lum, T. G. W., Lee, O. Y., Liu, C. K., & Bohg, J.",
+          "title": "Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2504.12609"
+            },
+            {
+              "label": "Website",
+              "url": "https://human2sim2robot.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/tylerlum/human2sim2robot"
+            }
+          ]
+        },
+        {
           "year": 2025,
           "authors": "Maddukuri, A., Jiang, Z., Chen, L. Y., Nasiriany, S., Xie, Y., Fang, Y., ... & Zhu, Y.",
           "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
           "links": [
             {
               "label": "arXiv",
-              "url": "https://co-training.github.io/resources/paper.pdf"
+              "url": "https://arxiv.org/abs/2503.24361"
             },
             {
               "label": "Website",
@@ -168,6 +306,78 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2502.20396"
+            },
+            {
+              "label": "Website",
+              "url": "https://toruowo.github.io/recipe/"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Singh, R., Allshire, A., Handa, A., Ratliff, N., & Van Wyk, K.",
+          "title": "DextrAH-RGB: Visuomotor Policies to Grasp Anything with Dexterous Hands",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2412.01791"
+            },
+            {
+              "label": "Website",
+              "url": "https://dextrah-rgb.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/NVlabs/Dex"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Lum, T. G. W., Matak, M., Makoviychuk, V., Handa, A., Allshire, A., Hermans, T., Ratliff, N. D., & Van Wyk, K.",
+          "title": "DextrAH-G: Pixels-to-Action Dexterous Arm-Hand Grasping with Geometric Fabrics",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2407.02274"
+            },
+            {
+              "label": "Website",
+              "url": "https://sites.google.com/view/dextrah-g"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/NVlabs/Dex"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "authors": "Van Wyk, K., Handa, A., Makoviychuk, V., Guo, Y., Allshire, A., & Ratliff, N. D.",
+          "title": "Geometric Fabrics: a Safe Guiding Medium for Policy Learning",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2405.02250"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "authors": "Handa, A., Allshire, A., Makoviychuk, V., Petrenko, A., Singh, R., Liu, J., ... & State, G.",
+          "title": "DeXtreme: Transfer of Agile In-hand Manipulation from Simulation to Reality",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2210.13702"
+            },
+            {
+              "label": "Website",
+              "url": "https://dextreme.org/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/isaac-sim/IsaacGymEnvs"
             }
           ]
         },
@@ -183,21 +393,10 @@
             {
               "label": "Website",
               "url": "https://binghao-huang.github.io/dynamic_handover/"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "",
-          "title": "Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2301.04195"
             },
             {
-              "label": "Website",
-              "url": "https://isaac-orbit.github.io/"
+              "label": "Code",
+              "url": "https://github.com/cypypccpy/dynamic_handover"
             }
           ]
         },
@@ -209,6 +408,33 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2211.11744"
+            },
+            {
+              "label": "Website",
+              "url": "https://taochenshh.github.io/projects/visual-dexterity"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Improbable-AI/dexenv"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "authors": "Allshire, A., Mittal, M., Lodaya, V., Makoviychuk, V., Makoviichuk, D., Widmaier, F., ... & Garg, A.",
+          "title": "Transferring Dexterous Manipulation from GPU Simulation to a Remote Real-World TriFinger",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2108.09779"
+            },
+            {
+              "label": "Website",
+              "url": "https://s2r2-ig.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/pairlab/leibnizgym"
             }
           ]
         }
@@ -229,6 +455,10 @@
             {
               "label": "Website",
               "url": "https://umi-gripper.github.io"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/real-stanford/universal_manipulation_interface"
             }
           ]
         },
@@ -239,7 +469,7 @@
           "links": [
             {
               "label": "arXiv",
-              "url": "https://arxiv.org/abs/2410.06440"
+              "url": "https://arxiv.org/abs/2408.06265"
             }
           ]
         },
@@ -251,6 +481,10 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/pdf/2306.04784"
+            },
+            {
+              "label": "Website",
+              "url": "https://dash-through-interaction.github.io/"
             }
           ]
         },
@@ -262,6 +496,14 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2309.06440"
+            },
+            {
+              "label": "Website",
+              "url": "https://v1.leaphand.com/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/leap-hand/LEAP_Hand_API"
             }
           ]
         },
@@ -274,7 +516,8 @@
               "label": "Paper",
               "url": "https://www.nature.com/articles/s41467-021-27261-0.pdf"
             }
-          ]
+          ],
+          "doi": "10.1038/s41467-021-27261-0"
         },
         {
           "year": 2012,
@@ -285,7 +528,8 @@
               "label": "Paper",
               "url": "https://ieeexplore.ieee.org/abstract/document/6224772/"
             }
-          ]
+          ],
+          "doi": "10.1109/ICRA.2012.6224772"
         }
       ]
     },
@@ -300,6 +544,14 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2601.20239"
+            },
+            {
+              "label": "Website",
+              "url": "https://martelzhang.github.io/touchguide/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/martelzhang/TouchGuide"
             }
           ]
         },
@@ -315,6 +567,10 @@
             {
               "label": "Website",
               "url": "https://adaptac-dex.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/kingchou007/adaptac-dex"
             }
           ]
         },
@@ -327,7 +583,8 @@
               "label": "Paper",
               "url": "https://ieeexplore.ieee.org/abstract/document/10766612"
             }
-          ]
+          ],
+          "doi": "10.1109/LRA.2024.3505783"
         },
         {
           "year": 2024,
@@ -337,6 +594,14 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2409.17549"
+            },
+            {
+              "label": "Website",
+              "url": "https://3dtacdex.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/tianhaowuhz/3dtacdex"
             }
           ]
         },
@@ -348,26 +613,6 @@
             {
               "label": "arXiv",
               "url": "https://arxiv.org/pdf/2104.01167"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "VLA",
-      "papers": [
-        {
-          "year": 2024,
-          "authors": "Kim, M. J., Pertsch, K., Karamcheti, S., Xiao, T., Balakrishna, A., Nair, S., ... & Finn, C.",
-          "title": "Openvla: An open-source vision-language-action model",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2406.09246"
-            },
-            {
-              "label": "Website",
-              "url": "https://openvla.github.io/"
             }
           ]
         }
@@ -388,6 +633,10 @@
             {
               "label": "Website",
               "url": "https://minimalist-compliance-control.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/real-stanford/minimalist_compliance_control"
             }
           ]
         },
@@ -403,6 +652,10 @@
             {
               "label": "Website",
               "url": "https://force-policy.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/force-policy/ForcePolicy"
             }
           ]
         },
@@ -418,6 +671,10 @@
             {
               "label": "Website",
               "url": "https://gmargo11.github.io/softmimic/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Improbable-AI/softmimic"
             }
           ]
         },
@@ -433,6 +690,10 @@
             {
               "label": "Website",
               "url": "https://unified-force.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/unified-force/UniFP"
             }
           ]
         },
@@ -448,6 +709,10 @@
             {
               "label": "Website",
               "url": "https://implicit-rdp.github.io"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Chen-Wendi/ImplicitRDP"
             }
           ]
         },
@@ -463,6 +728,10 @@
             {
               "label": "Website",
               "url": "https://adaptive-compliance.github.io/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/yifan-hou/adaptive_compliance_policy"
             }
           ]
         },
@@ -478,6 +747,10 @@
             {
               "label": "Website",
               "url": "https://tonyfang.net/FoAR/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Alan-Heoooh/FoAR"
             }
           ]
         }
@@ -496,11 +769,11 @@
               "url": "https://arxiv.org/abs/2304.04150"
             },
             {
-              "label": "Code",
+              "label": "Website",
               "url": "https://kzakka.com/robopianist/"
             },
             {
-              "label": "Website",
+              "label": "Code",
               "url": "https://github.com/google-research/robopianist"
             }
           ]
