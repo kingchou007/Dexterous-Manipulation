@@ -9,7 +9,11 @@
   var status = document.getElementById("status");
   var input = document.getElementById("q");
 
-  var papers = []; // { el, text, fields: [{ el, text }] }; fields are the parts a search highlights
+  var filterBox = document.getElementById("filter");
+  var filterName = document.getElementById("filter-name");
+
+  var papers = []; // { el, text, keywords, tags, fields: [{ el, text }] }; fields are the parts a search highlights
+  var keyword = null; // the keyword the list is filtered to, set by clicking a tag
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -97,6 +101,25 @@
       item.appendChild(p);
     });
 
+    var tags = [];
+    var keywords = paper.keywords || [];
+    if (keywords.length) {
+      var tagList = el("ul", "tags");
+      tagList.setAttribute("aria-label", "Keywords");
+      keywords.forEach(function (name) {
+        var button = el("button", null, name);
+        button.type = "button";
+        button.title = "Show only papers tagged " + name;
+        button.setAttribute("aria-pressed", "false");
+        button.addEventListener("click", function () { setKeyword(keyword === name ? null : name); });
+        tags.push({ el: button, name: name });
+        var li = el("li");
+        li.appendChild(button);
+        tagList.appendChild(li);
+      });
+      item.appendChild(tagList);
+    }
+
     var links = el("ul", "links");
     (paper.links || []).forEach(function (link) {
       var href = safeUrl(link.url);
@@ -127,8 +150,10 @@
     return {
       el: item,
       fields: fields,
+      keywords: keywords,
+      tags: tags,
       // Link URLs are searchable too, so a project name that is not in the title still matches.
-      text: [paper.title, paper.authors, paper.year, paper.tldr, paper.insight]
+      text: [paper.title, paper.authors, paper.year, paper.tldr, paper.insight, keywords.join(" ")]
         .concat((paper.links || []).map(function (link) { return link.url; }))
         .join(" ").toLowerCase()
     };
@@ -155,7 +180,9 @@
     var shown = 0;
 
     papers.forEach(function (paper) {
-      var match = terms.every(function (term) { return paper.text.indexOf(term) !== -1; });
+      var match = (!keyword || paper.keywords.indexOf(keyword) !== -1) &&
+        terms.every(function (term) { return paper.text.indexOf(term) !== -1; });
+      paper.tags.forEach(function (tag) { tag.el.setAttribute("aria-pressed", String(tag.name === keyword)); });
       paper.el.hidden = !match;
       if (!match) return;
       shown += 1;
@@ -164,10 +191,23 @@
 
     document.getElementById("empty").hidden = shown !== 0;
     var total = papers.length + (papers.length === 1 ? " paper" : " papers");
-    status.textContent = terms.length ? shown + " of " + total : total;
+    status.textContent = terms.length || keyword ? shown + " of " + total : total;
+    filterBox.hidden = !keyword;
+    filterName.textContent = keyword || "";
+  }
+
+  // Filters the list to one keyword (null clears it) and keeps it in the URL as ?k=.
+  function setKeyword(name) {
+    keyword = name;
+    var url = new URL(location.href);
+    if (name) url.searchParams.set("k", name);
+    else url.searchParams.delete("k");
+    history.replaceState(null, "", url);
+    applyFilter();
   }
 
   input.addEventListener("input", applyFilter);
+  document.getElementById("filter-clear").addEventListener("click", function () { setKeyword(null); });
 
   document.addEventListener("keydown", function (event) {
     if (event.key === "/" && document.activeElement !== input && !event.metaKey && !event.ctrlKey && !event.altKey) {
@@ -195,8 +235,10 @@
     })
     .then(function (loaded) {
       render(loaded[0], loaded[1]);
-      // ?q=grasping opens the page with a search already applied.
-      input.value = new URLSearchParams(location.search).get("q") || "";
+      // ?q=grasping opens the page with a search already applied, ?k=grasping with a keyword filter.
+      var params = new URLSearchParams(location.search);
+      input.value = params.get("q") || "";
+      keyword = params.get("k") || null;
       applyFilter();
     })
     .catch(function (error) {

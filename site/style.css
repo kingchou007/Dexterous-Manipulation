@@ -105,6 +105,21 @@ h1 { margin: 0; font-size: 20px; line-height: 1.25; }
 .note { margin: 4px 0 0; font-size: 13px; overflow-wrap: anywhere; }
 .note b { font-weight: 600; }
 
+.tags { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; }
+
+/* keyword tags and the clear button are plain text buttons */
+.tags button, .filter button {
+  padding: 0; border: 0; background: none; font: inherit; cursor: pointer;
+}
+.tags button { color: var(--muted); }
+.tags button:hover, .filter button:hover { text-decoration: underline; }
+.tags button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+.tags button:focus-visible, .filter button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+.filter { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 4px 0 0; font-size: 13px; }
+.filter[hidden] { display: none; }
+.filter button { color: var(--link); }
+
 .stat { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 mark { background: var(--mark); color: inherit; }
