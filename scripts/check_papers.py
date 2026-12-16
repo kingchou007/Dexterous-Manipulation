@@ -5,8 +5,12 @@
     python3 scripts/check_papers.py --readme    # also compare against README.md (run in CI)
 
 papers.json is one flat list of papers, newest year first. With --readme, every
-entry is rendered back into the README format (a bullet plus indented TL;DR and
-Insight bullets) and the two lists must be identical and in the same order.
+entry is rendered back into the README format (a bullet plus indented TL;DR,
+Insight and Keywords bullets) and the two lists must be identical and in the
+same order.
+
+Keywords come from the controlled vocabulary in KEYWORDS below, so the same
+idea always uses the same word. To use a new keyword, add it there first.
 """
 import json
 import pathlib
@@ -17,6 +21,20 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "papers.json"
 README = ROOT / "README.md"
 NOTES = (("tldr", "TL;DR"), ("insight", "Insight"))  # papers.json field, README label
+KEYWORDS = {
+    # task
+    "in-hand reorientation", "grasping", "tool use", "bimanual", "handover", "teleoperation",
+    # policy input
+    "object pose", "depth", "RGB", "point cloud",
+    # method
+    "teacher-student distillation", "domain randomization", "PBT", "geometric fabrics",
+    "human video", "co-training", "object-centric", "multi-agent RL", "keypoints",
+    # hardware
+    "Allegro", "Kuka-Allegro", "humanoid", "TriFinger",
+    # evidence
+    "real robot", "simulation only",
+}
+KEYWORDS_PER_PAPER = (3, 6)
 
 
 def load_data():
@@ -37,6 +55,17 @@ def load_data():
             text = paper.get(field)
             if not isinstance(text, str) or not text.strip() or text != " ".join(text.split()):
                 errors.append(f"{where}: '{field}' must be one line of text without extra spaces")
+        keywords = paper.get("keywords")
+        if not isinstance(keywords, list) or not all(isinstance(k, str) for k in keywords):
+            errors.append(f"{where}: 'keywords' must be a list of strings")
+            paper["keywords"] = []
+        else:
+            low, high = KEYWORDS_PER_PAPER
+            if not low <= len(keywords) <= high or len(set(keywords)) != len(keywords):
+                errors.append(f"{where}: needs {low} to {high} distinct keywords, has {len(keywords)}")
+            for keyword in keywords:
+                if keyword not in KEYWORDS:
+                    errors.append(f"{where}: keyword {keyword!r} is not in the vocabulary (KEYWORDS)")
         links = paper.get("links", [])
         if not isinstance(links, list):
             errors.append(f"{where}: 'links' must be a list")
@@ -60,6 +89,7 @@ def as_readme_entry(paper):
     links = ", ".join(f"[{l['label']}]({l['url']})" for l in paper.get("links", []))
     lines = [f"* ({paper['year']}) {authors + ' ' if authors else ''}{paper['title']}. - {links}"]
     lines += [f"  * **{label}:** {paper[field]}" for field, label in NOTES]
+    lines.append(f"  * **Keywords:** {', '.join(paper['keywords'])}")
     return "\n".join(lines)
 
 

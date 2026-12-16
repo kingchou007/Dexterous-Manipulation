@@ -18,7 +18,13 @@
       }
     ],
     "tldr": "Trains dexterous tool-use skills on non-rigid materials (sand scooping, play-dough rod-rolling and four other tasks) using rigid-body simulation only, and transfers them zero-shot to a real 19-DoF hand-arm system; selecting the best domain parameters improves task metrics by 1.5-3.8x.",
-    "insight": "Instead of simulating sand or dough, the policy tracks procedurally generated tool trajectories and takes the parameters of the trajectory as an input, so one policy covers a family of behaviors. Which behavior suits the real material is then found by a cheap search over a few parameters after training, not by more RL."
+    "insight": "Instead of simulating sand or dough, the policy tracks procedurally generated tool trajectories and takes the parameters of the trajectory as an input, so one policy covers a family of behaviors. Which behavior suits the real material is then found by a cheap search over a few parameters after training, not by more RL.",
+    "keywords": [
+      "tool use",
+      "point cloud",
+      "teacher-student distillation",
+      "real robot"
+    ]
   },
   {
     "year": 2026,
@@ -35,7 +41,39 @@
       }
     ],
     "tldr": "Trains one bimanual arm-hand policy that moves objects to goal poses, with pickup, regrasping, in-hand adjustment and handover emerging from a single object-centric reward; on real hardware it succeeds in 61 of 80 trials (76.3%) across four tasks with unseen objects.",
-    "insight": "Coordination is shaped by the training environments, not by extra reward terms: goal sampling and per-hand workspace limits make handover the only way to reach some goals. Experts trained this way are refined on each other's transition states and distilled into one policy."
+    "insight": "Coordination is shaped by the training environments, not by extra reward terms: goal sampling and per-hand workspace limits make handover the only way to reach some goals. Experts trained this way are refined on each other's transition states and distilled into one policy.",
+    "keywords": [
+      "bimanual",
+      "handover",
+      "object-centric",
+      "object pose",
+      "teacher-student distillation",
+      "real robot"
+    ]
+  },
+  {
+    "year": 2026,
+    "authors": "Li, P., Chen, Z., Wu, Y., Wei, P., Li, Y., Wang, T., ... & Huang, S.",
+    "title": "Towards Human-level Dexterous Teleoperation",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2607.11481"
+      },
+      {
+        "label": "Website",
+        "url": "https://bigai-dex.github.io/blog/teledexter/"
+      }
+    ],
+    "tldr": "TeleDexter is a teleoperation controller, trained with single-stage RL in simulation and transferred zero-shot to the real robot, that tracks operator-specified fingertip and object pose targets together; on seven in-hand reorientation and long-horizon tool-use tasks across two dexterous hands it reaches a 75% average success rate where all baselines consistently fail.",
+    "insight": "The operator commands what the fingertips and the object should do, and a learned low-level controller handles the contact physics that kinematic retargeting ignores. Training on consecutive subgoals from human reference motions (sparse subgoal reward plus dense tracking reward), not on frame-by-frame imitation, leaves room to find feasible contact switches; random action masking is what the authors credit for the sim-to-real transfer.",
+    "keywords": [
+      "teleoperation",
+      "in-hand reorientation",
+      "tool use",
+      "domain randomization",
+      "real robot"
+    ]
   },
   {
     "year": 2026,
@@ -56,7 +94,15 @@
       }
     ],
     "tldr": "Trains a single RL policy in simulation to move procedurally generated tool-like objects to random goal poses, then uses it zero-shot for real tool use by following tool pose trajectories from human videos; it outperforms retargeting and fixed-grasp methods by 37% and matches specialist RL policies.",
-    "insight": "Framing tool use as moving the tool through a sequence of goal poses removes per-task reward design, and learning to reach arbitrary poses already induces grasping, in-hand reorientation and stable holding. Conditioning on the 6D pose and a coarse grasp bounding box, not on images, sidesteps the visual sim-to-real gap."
+    "insight": "Framing tool use as moving the tool through a sequence of goal poses removes per-task reward design, and learning to reach arbitrary poses already induces grasping, in-hand reorientation and stable holding. Conditioning on the 6D pose and a coarse grasp bounding box, not on images, sidesteps the visual sim-to-real gap.",
+    "keywords": [
+      "tool use",
+      "in-hand reorientation",
+      "object-centric",
+      "object pose",
+      "human video",
+      "real robot"
+    ]
   },
   {
     "year": 2025,
@@ -73,7 +119,15 @@
       }
     ],
     "tldr": "Trains depth-based dexterous grasping policies for a Kuka-Allegro arm-hand end to end with RL by running the simulator and PPO on separate GPUs, which doubles the number of environments on the same four-GPU node, and improves on the previous state-of-the-art vision-based results in the real world.",
-    "insight": "A state-based teacher sees things a camera cannot, so a vision student cannot fully imitate it; a depth teacher distilled into stereo RGB has no such observability gap and did better in simulation and reality. GPU memory, and so batch size, is the bottleneck for vision-based RL, and the larger batch also improved real-world performance."
+    "insight": "A state-based teacher sees things a camera cannot, so a vision student cannot fully imitate it; a depth teacher distilled into stereo RGB has no such observability gap and did better in simulation and reality. GPU memory, and so batch size, is the bottleneck for vision-based RL, and the larger batch also improved real-world performance.",
+    "keywords": [
+      "grasping",
+      "depth",
+      "RGB",
+      "teacher-student distillation",
+      "Kuka-Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2025,
@@ -94,7 +148,15 @@
       }
     ],
     "tldr": "Human2Sim2Robot learns dexterous manipulation policies with RL in simulation from one RGB-D video of a human doing the task and transfers them zero-shot to a real robot, outperforming object-aware replay by over 55% and imitation learning by over 68%.",
-    "insight": "The video specifies the task but supplies no actions: only the object pose trajectory (an object-centric, embodiment-agnostic reward) and one pre-manipulation hand pose (to initialize and guide exploration) are extracted. RL then finds motions that suit the robot's own hand, so accurate human hand tracking and retargeting are not needed."
+    "insight": "The video specifies the task but supplies no actions: only the object pose trajectory (an object-centric, embodiment-agnostic reward) and one pre-manipulation hand pose (to initialize and guide exploration) are extracted. RL then finds motions that suit the robot's own hand, so accurate human hand tracking and retargeting are not needed.",
+    "keywords": [
+      "grasping",
+      "human video",
+      "object-centric",
+      "object pose",
+      "Kuka-Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2025,
@@ -111,7 +173,13 @@
       }
     ],
     "tldr": "A systematic study of training vision-based manipulation policies on a mixture of simulation and real-world data, on a robot arm and a humanoid, showing that simulation data improves real-world task performance by an average of 38%.",
-    "insight": "Co-training needs much less sim-real alignment than sim-to-real transfer: simulation data helps even when it differs notably from the real setup, and diverse simulation data improves generalization to unseen real scenarios. The recipe is to use far more simulation data than real data and to tune the co-training ratio."
+    "insight": "Co-training needs much less sim-real alignment than sim-to-real transfer: simulation data helps even when it differs notably from the real setup, and diverse simulation data improves generalization to unseen real scenarios. The recipe is to use far more simulation data than real data and to tune the co-training ratio.",
+    "keywords": [
+      "co-training",
+      "RGB",
+      "humanoid",
+      "real robot"
+    ]
   },
   {
     "year": 2025,
@@ -128,7 +196,15 @@
       }
     ],
     "tldr": "A sim-to-real RL recipe that trains a humanoid with multi-fingered hands on three vision-based tasks (grasp-and-reach, box lift and bimanual handover), reporting 90% success on seen objects and 60 to 80% on novel objects.",
-    "insight": "There is no single trick; four parts each remove one blocker: automated real-to-sim tuning from less than four minutes of real data, a reward based on contact and object goals for bimanual coordination, per-task RL distilled into one generalist policy, and an object representation that mixes low- and high-dimensional features."
+    "insight": "There is no single trick; four parts each remove one blocker: automated real-to-sim tuning from less than four minutes of real data, a reward based on contact and object goals for bimanual coordination, per-task RL distilled into one generalist policy, and an object representation that mixes low- and high-dimensional features.",
+    "keywords": [
+      "bimanual",
+      "handover",
+      "depth",
+      "teacher-student distillation",
+      "humanoid",
+      "real robot"
+    ]
   },
   {
     "year": 2024,
@@ -149,7 +225,15 @@
       }
     ],
     "tldr": "Grasps diverse objects with an arm-hand system end to end from stereo RGB images, trained entirely in simulation; in the real world it is competitive with depth-based policies and generalizes to unseen geometry, texture and lighting.",
-    "insight": "A privileged teacher is trained with RL on top of a geometric fabric controller and distilled into an RGB student using photorealistic tiled rendering with randomized backgrounds, materials and textures. The authors state it is the first robust sim-to-real transfer of an end-to-end RGB policy for a task this dynamic and contact-rich."
+    "insight": "A privileged teacher is trained with RL on top of a geometric fabric controller and distilled into an RGB student using photorealistic tiled rendering with randomized backgrounds, materials and textures. The authors state it is the first robust sim-to-real transfer of an end-to-end RGB policy for a task this dynamic and contact-rich.",
+    "keywords": [
+      "grasping",
+      "RGB",
+      "teacher-student distillation",
+      "geometric fabrics",
+      "Kuka-Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2024,
@@ -170,7 +254,15 @@
       }
     ],
     "tldr": "A depth-based grasping policy trained entirely in simulation that lets a 23-motor arm-hand robot grasp and transport a large variety of objects safely, continuously and at high speed, with zero-shot transfer to the real robot.",
-    "insight": "The RL policy does not command joints directly; it acts on a geometric fabric controller that already avoids collisions and respects joint constraints, so fast behavior stays safe on hardware and the policy has less to discover. A privileged teacher is then distilled into a depth student that also predicts the object position."
+    "insight": "The RL policy does not command joints directly; it acts on a geometric fabric controller that already avoids collisions and respects joint constraints, so fast behavior stays safe on hardware and the policy has less to discover. A privileged teacher is then distilled into a depth student that also predicts the object position.",
+    "keywords": [
+      "grasping",
+      "depth",
+      "teacher-student distillation",
+      "geometric fabrics",
+      "Kuka-Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2024,
@@ -183,7 +275,14 @@
       }
     ],
     "tldr": "Proposes training RL policies on top of geometric fabrics, a layer of artificial second-order dynamics, and demonstrates it on in-hand cube reorientation with a highly actuated robot hand, where it rotates the cube faster in the real world than the DeXtreme policies.",
-    "insight": "Joint PD or operational-space control only gives straight-line motion toward a target and leaves safety to the policy; a fabric puts joint limits, acceleration and jerk constraints and contact-seeking finger paths into the controller. The policy can then output bang-bang-like actions that are still safe on a real robot, and reward design gets simpler."
+    "insight": "Joint PD or operational-space control only gives straight-line motion toward a target and leaves safety to the policy; a fabric puts joint limits, acceleration and jerk constraints and contact-seeking finger paths into the controller. The policy can then output bang-bang-like actions that are still safe on a real robot, and reward design gets simpler.",
+    "keywords": [
+      "in-hand reorientation",
+      "object pose",
+      "geometric fabrics",
+      "Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2023,
@@ -204,7 +303,14 @@
       }
     ],
     "tldr": "Transfers in-hand cube reorientation from Isaac Gym to a real Allegro Hand using three RGB cameras for pose estimation, outperforming the best prior vision-based policies on the task and staying competitive with policies that use motion capture.",
-    "insight": "Robustness comes from randomization at scale: a vectorized automatic domain randomization keeps widening the randomization ranges while the policy still performs, and the pose estimator is trained entirely in simulation. It showed that this result is reachable with an affordable hand, off-the-shelf cameras and 8 GPUs."
+    "insight": "Robustness comes from randomization at scale: a vectorized automatic domain randomization keeps widening the randomization ranges while the policy still performs, and the pose estimator is trained entirely in simulation. It showed that this result is reachable with an affordable hand, off-the-shelf cameras and 8 GPUs.",
+    "keywords": [
+      "in-hand reorientation",
+      "object pose",
+      "domain randomization",
+      "Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2023,
@@ -225,7 +331,14 @@
       }
     ],
     "tldr": "Trains two Allegro hands on xArm arms to throw an object with one hand and catch it with the other, using multi-agent RL in simulation and sim-to-real transfer, and shows significant improvements over baselines on multiple real objects.",
-    "insight": "The catcher should not trust the planned throw target, because real throws deviate from simulation: a learned model predicts where the object is actually heading and the catch policy conditions on that prediction in closed loop. Treating each hand as its own agent with partial observations also made the policies more robust in transfer."
+    "insight": "The catcher should not trust the planned throw target, because real throws deviate from simulation: a learned model predicts where the object is actually heading and the catch policy conditions on that prediction in closed loop. Treating each hand as its own agent with partial observations also made the policies more robust in transfer.",
+    "keywords": [
+      "bimanual",
+      "handover",
+      "multi-agent RL",
+      "Allegro",
+      "real robot"
+    ]
   },
   {
     "year": 2023,
@@ -246,7 +359,13 @@
       }
     ],
     "tldr": "A controller trained with RL in simulation that reorients new and complex object shapes by any rotation in real time from a single commodity depth camera, including in the air with a downward-facing hand, with a median reorientation time close to seven seconds.",
-    "insight": "A teacher with full state is distilled into a student that maps point clouds straight to actions, which avoids defining poses or keypoints per object and so generalizes to new shapes. Training the student on synthetic point clouds first and fine-tuning on rendered ones made training time practical; the authors are open about the limits (a held-out duck-shaped object was dropped in 56 percent of the trials)."
+    "insight": "A teacher with full state is distilled into a student that maps point clouds straight to actions, which avoids defining poses or keypoints per object and so generalizes to new shapes. Training the student on synthetic point clouds first and fine-tuning on rendered ones made training time practical; the authors are open about the limits (a held-out duck-shaped object was dropped in 56 percent of the trials).",
+    "keywords": [
+      "in-hand reorientation",
+      "point cloud",
+      "teacher-student distillation",
+      "real robot"
+    ]
   },
   {
     "year": 2023,
@@ -267,7 +386,14 @@
       }
     ],
     "tldr": "Trains simulated one- and two-arm Kuka-Allegro systems (up to 46 degrees of freedom) in Isaac Gym to regrasp, throw and reorient objects, using decentralized population-based training on top of PPO; all results are in simulation.",
-    "insight": "The bottleneck in these tasks is exploration and run-to-run variance: with equal compute, a population-based outer loop that also tunes hyperparameters and reward settings beat the best of 8 independent PPO runs in all scenarios. A meta-objective on the sparse task outcome lets the outer loop tune the dense reward automatically."
+    "insight": "The bottleneck in these tasks is exploration and run-to-run variance: with equal compute, a population-based outer loop that also tunes hyperparameters and reward settings beat the best of 8 independent PPO runs in all scenarios. A meta-objective on the sparse task outcome lets the outer loop tune the dense reward automatically.",
+    "keywords": [
+      "in-hand reorientation",
+      "bimanual",
+      "PBT",
+      "Kuka-Allegro",
+      "simulation only"
+    ]
   },
   {
     "year": 2022,
@@ -288,6 +414,14 @@
       }
     ],
     "tldr": "Trains a policy in Isaac Gym to move a cube to an arbitrary 6-DoF pose with three fingers and deploys it on a remote real TriFinger robot, reaching an 83% success rate.",
-    "insight": "Representing the object pose as keypoints, not position plus quaternion, in both the observations and the reward makes 6-DoF reposing easier to learn and transfers better. Together with domain randomization this was enough to transfer to a robot the authors had no physical access to."
+    "insight": "Representing the object pose as keypoints, not position plus quaternion, in both the observations and the reward makes 6-DoF reposing easier to learn and transfers better. Together with domain randomization this was enough to transfer to a robot the authors had no physical access to.",
+    "keywords": [
+      "in-hand reorientation",
+      "object pose",
+      "keypoints",
+      "domain randomization",
+      "TriFinger",
+      "real robot"
+    ]
   }
 ]
