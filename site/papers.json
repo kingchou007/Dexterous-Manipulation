@@ -1,784 +1,293 @@
-{
-  "categories": [
-    {
-      "name": "Teleoperation",
-      "papers": [
-        {
-          "year": 2026,
-          "authors": "Li, P., Chen, Z., Wu, Y., Wei, P., Li, Y., Wang, T., ... & Huang, S.",
-          "title": "Towards Human-level Dexterous Teleoperation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2607.11481"
-            },
-            {
-              "label": "Website",
-              "url": "https://bigai-dex.github.io/blog/teledexter/"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Liu, Jason Jingzhou, et al.",
-          "title": "Factr: Force-attending curriculum training for contact-rich policy learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2502.17432"
-            },
-            {
-              "label": "Website",
-              "url": "https://jasonjzliu.com/factr/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/RaindragonD/FACTR"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Wang, C., Shi, H., Wang, W., Zhang, R., Fei-Fei, L., & Liu, C. K.",
-          "title": "Dexcap: Scalable and portable mocap data collection system for dexterous manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2403.07788"
-            },
-            {
-              "label": "Website",
-              "url": "https://dex-cap.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/j96w/DexCap"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Qin, Y., Yang, W., Huang, B., Van Wyk, K., Su, H., Wang, X., ... & Fox, D.",
-          "title": "Anyteleop: A general vision-based dexterous robot arm-hand teleoperation system",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2307.04577"
-            },
-            {
-              "label": "Website",
-              "url": "https://yzqin.github.io/anyteleop/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/dexsuite/dex-retargeting"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Arunachalam, S. P., Güzey, I., Chintala, S., & Pinto, L.",
-          "title": "Holo-dex: Teaching dexterity with immersive mixed reality",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2210.06463"
-            },
-            {
-              "label": "Website",
-              "url": "https://holo-dex.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/SridharPandian/Holo-Dex"
-            }
-          ]
-        },
-        {
-          "year": 2020,
-          "authors": "Handa, A., Van Wyk, K., Yang, W., Liang, J., Chao, Y. W., Wan, Q., ... & Fox, D.",
-          "title": "Dexpilot: Vision-based teleoperation of dexterous robotic hand-arm system",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/1910.03135"
-            },
-            {
-              "label": "Website",
-              "url": "https://sites.google.com/view/dex-pilot"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Reinforcement Learning",
-      "papers": [
-        {
-          "year": 2024,
-          "authors": "Ankile, L., Simeonov, A., Shenfeld, I., Torne, M., & Agrawal, P.",
-          "title": "From Imitation to Refinement--Residual RL for Precise Assembly",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2407.16677"
-            },
-            {
-              "label": "Website",
-              "url": "https://residual-assembly.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/ankile/robust-rearrangement"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Petrenko, A., Allshire, A., State, G., Handa, A., & Makoviychuk, V.",
-          "title": "DexPBT: Scaling up Dexterous Manipulation for Hand-Arm Systems with Population Based Training",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2305.12127"
-            },
-            {
-              "label": "Website",
-              "url": "https://sites.google.com/view/dexpbt"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/isaac-sim/IsaacGymEnvs"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Learning From Human",
-      "papers": [
-        {
-          "year": 2024,
-          "authors": "Kareer, S., Patel, D., Punamiya, R., Mathur, P., Cheng, S., Wang, C., ... & Xu, D.",
-          "title": "Egomimic: Scaling imitation learning via egocentric video",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2410.24221"
-            },
-            {
-              "label": "Website",
-              "url": "https://egomimic.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/SimarKareer/EgoMimic"
-            }
-          ]
-        },
-        {
-          "year": 2022,
-          "authors": "Shaw, K., Bahl, S., & Pathak, D.",
-          "title": "Videodex: Learning dexterity from internet videos",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2212.04498"
-            },
-            {
-              "label": "Website",
-              "url": "https://video-dex.github.io"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Sim2Real",
-      "papers": [
-        {
-          "year": 2026,
-          "authors": "Han, B., & Deng, J.",
-          "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2611.20202"
-            },
-            {
-              "label": "Website",
-              "url": "https://beininghan.github.io/DAPPT-web/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/princeton-vl/DAPPT"
-            }
-          ]
-        },
-        {
-          "year": 2026,
-          "authors": "Yan, Q., Liu, Y., Sharma, A., Qi, H., Shi, G., & Liu, C. K.",
-          "title": "SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2611.10410"
-            },
-            {
-              "label": "Website",
-              "url": "https://simduoreal.github.io/"
-            }
-          ]
-        },
-        {
-          "year": 2026,
-          "authors": "Kedia, K., Lum, T. G. W., Bohg, J., & Liu, C. K.",
-          "title": "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2602.16863"
-            },
-            {
-              "label": "Website",
-              "url": "https://simtoolreal.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/tylerlum/simtoolreal"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Singh, R., Van Wyk, K., Abbeel, P., Malik, J., Ratliff, N., & Handa, A.",
-          "title": "End-to-end RL Improves Dexterous Grasping Policies",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2509.16434"
-            },
-            {
-              "label": "Website",
-              "url": "https://e2e4robotics.com/"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Lum, T. G. W., Lee, O. Y., Liu, C. K., & Bohg, J.",
-          "title": "Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2504.12609"
-            },
-            {
-              "label": "Website",
-              "url": "https://human2sim2robot.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/tylerlum/human2sim2robot"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Maddukuri, A., Jiang, Z., Chen, L. Y., Nasiriany, S., Xie, Y., Fang, Y., ... & Zhu, Y.",
-          "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2503.24361"
-            },
-            {
-              "label": "Website",
-              "url": "https://co-training.github.io/"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Lin, T., Sachdev, K., Fan, L., Malik, J., & Zhu, Y.",
-          "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2502.20396"
-            },
-            {
-              "label": "Website",
-              "url": "https://toruowo.github.io/recipe/"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Singh, R., Allshire, A., Handa, A., Ratliff, N., & Van Wyk, K.",
-          "title": "DextrAH-RGB: Visuomotor Policies to Grasp Anything with Dexterous Hands",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2412.01791"
-            },
-            {
-              "label": "Website",
-              "url": "https://dextrah-rgb.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/NVlabs/Dex"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Lum, T. G. W., Matak, M., Makoviychuk, V., Handa, A., Allshire, A., Hermans, T., Ratliff, N. D., & Van Wyk, K.",
-          "title": "DextrAH-G: Pixels-to-Action Dexterous Arm-Hand Grasping with Geometric Fabrics",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2407.02274"
-            },
-            {
-              "label": "Website",
-              "url": "https://sites.google.com/view/dextrah-g"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/NVlabs/Dex"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Van Wyk, K., Handa, A., Makoviychuk, V., Guo, Y., Allshire, A., & Ratliff, N. D.",
-          "title": "Geometric Fabrics: a Safe Guiding Medium for Policy Learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2405.02250"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Handa, A., Allshire, A., Makoviychuk, V., Petrenko, A., Singh, R., Liu, J., ... & State, G.",
-          "title": "DeXtreme: Transfer of Agile In-hand Manipulation from Simulation to Reality",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2210.13702"
-            },
-            {
-              "label": "Website",
-              "url": "https://dextreme.org/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/isaac-sim/IsaacGymEnvs"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Huang, B., Chen, Y., Wang, T., Qin, Y., Yang, Y., Atanasov, N., & Wang, X.",
-          "title": "Dynamic handover: Throw and catch with bimanual hands",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/pdf/2309.05655"
-            },
-            {
-              "label": "Website",
-              "url": "https://binghao-huang.github.io/dynamic_handover/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/cypypccpy/dynamic_handover"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Chen, T., Tippur, M., Wu, S., Kumar, V., Adelson, E., & Agrawal, P.",
-          "title": "Visual dexterity: In-hand reorientation of novel and complex object shapes",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2211.11744"
-            },
-            {
-              "label": "Website",
-              "url": "https://taochenshh.github.io/projects/visual-dexterity"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/Improbable-AI/dexenv"
-            }
-          ]
-        },
-        {
-          "year": 2022,
-          "authors": "Allshire, A., Mittal, M., Lodaya, V., Makoviychuk, V., Makoviichuk, D., Widmaier, F., ... & Garg, A.",
-          "title": "Transferring Dexterous Manipulation from GPU Simulation to a Remote Real-World TriFinger",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2108.09779"
-            },
-            {
-              "label": "Website",
-              "url": "https://s2r2-ig.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/pairlab/leibnizgym"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Hardware System",
-      "papers": [
-        {
-          "year": 2024,
-          "authors": "Chi, C., Xu, Z., Pan, C., Cousineau, E., Burchfiel, B., Feng, S., Tedrake, R., & Song, S.",
-          "title": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2402.10329"
-            },
-            {
-              "label": "Website",
-              "url": "https://umi-gripper.github.io"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/real-stanford/universal_manipulation_interface"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Romero, B., Fang, H. S., Agrawal, P., & Adelson, E.",
-          "title": "Eyesight hand: Design of a fully-actuated dexterous robot hand with integrated vision-based tactile sensors and compliant actuation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2408.06265"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Mannam, P., Shaw, K., Bauer, D., Oh, J., Pathak, D., & Pollard, N.",
-          "title": "Designing anthropomorphic soft hands through interaction",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/pdf/2306.04784"
-            },
-            {
-              "label": "Website",
-              "url": "https://dash-through-interaction.github.io/"
-            }
-          ]
-        },
-        {
-          "year": 2023,
-          "authors": "Shaw, K., Agarwal, A., & Pathak, D.",
-          "title": "Leap hand: Low-cost, efficient, and anthropomorphic hand for robot learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2309.06440"
-            },
-            {
-              "label": "Website",
-              "url": "https://v1.leaphand.com/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/leap-hand/LEAP_Hand_API"
-            }
-          ]
-        },
-        {
-          "year": 2021,
-          "authors": "Kim, U., Jung, D., Jeong, H., Park, J., Jung, H. M., Cheong, J., ... & Park, C.",
-          "title": "Integrated linkage-driven dexterous anthropomorphic robotic hand",
-          "links": [
-            {
-              "label": "Paper",
-              "url": "https://www.nature.com/articles/s41467-021-27261-0.pdf"
-            }
-          ],
-          "doi": "10.1038/s41467-021-27261-0"
-        },
-        {
-          "year": 2012,
-          "authors": "Bridgwater, L. B., Ihrke, C. A., Diftler, M. A., Abdallah, M. E., Radford, N. A., Rogers, J. M., ... & Linn, D. M.",
-          "title": "The robonaut 2 hand-designed to do work with tools",
-          "links": [
-            {
-              "label": "Paper",
-              "url": "https://ieeexplore.ieee.org/abstract/document/6224772/"
-            }
-          ],
-          "doi": "10.1109/ICRA.2012.6224772"
-        }
-      ]
-    },
-    {
-      "name": "Tactile Sensing",
-      "papers": [
-        {
-          "year": 2026,
-          "authors": "Zhang, Z., Ma, J., Yang, X., Wen, X., Zhang, Y., Li, B., Qin, Y., Liu, J., Zhao, C., Kang, L., Hong, H., Yin, Z., Torr, P., Su, H., Zhang, R., & Ma, D.",
-          "title": "TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2601.20239"
-            },
-            {
-              "label": "Website",
-              "url": "https://martelzhang.github.io/touchguide/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/martelzhang/TouchGuide"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Li, J., Wu, T., Zhang, J., Chen, Z., Jin, H., Wu, M., ... & Dong, H.",
-          "title": "Adaptive Visuo-Tactile Fusion with Predictive Force Attention for Dexterous Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2505.13982"
-            },
-            {
-              "label": "Website",
-              "url": "https://adaptac-dex.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/kingchou007/adaptac-dex"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Wu, Q., Wang, H., Zhou, J., Xiong, X., & Lou, Y.",
-          "title": "TARS: Tactile Affordance in Robot Synesthesia for Dexterous Manipulation",
-          "links": [
-            {
-              "label": "Paper",
-              "url": "https://ieeexplore.ieee.org/abstract/document/10766612"
-            }
-          ],
-          "doi": "10.1109/LRA.2024.3505783"
-        },
-        {
-          "year": 2024,
-          "authors": "Wu, T., Li, J., Zhang, J., Wu, M., & Dong, H.",
-          "title": "Canonical representation and force-based pretraining of 3d tactile for dexterous visuo-tactile policy learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2409.17549"
-            },
-            {
-              "label": "Website",
-              "url": "https://3dtacdex.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/tianhaowuhz/3dtacdex"
-            }
-          ]
-        },
-        {
-          "year": 2021,
-          "authors": "Dong, S., Jha, D. K., Romeres, D., Kim, S., Nikovski, D., & Rodriguez, A.",
-          "title": "Tactile-rl for insertion: Generalization to objects of unknown geometry",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/pdf/2104.01167"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Compliance and Force Control",
-      "papers": [
-        {
-          "year": 2026,
-          "authors": "Shi, H., Hu, S., Hou, Y., Wang, W., Liu, K., & Song, S.",
-          "title": "Minimalist Compliance Control",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2603.00913"
-            },
-            {
-              "label": "Website",
-              "url": "https://minimalist-compliance-control.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/real-stanford/minimalist_compliance_control"
-            }
-          ]
-        },
-        {
-          "year": 2026,
-          "authors": "Fang, H., Tang, S., Mei, M., Qin, H., He, Z., Chen, J., Feng, Y., Wang, C., Liu, W., He, Z., Lu, C., & Wang, S.",
-          "title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2602.22088"
-            },
-            {
-              "label": "Website",
-              "url": "https://force-policy.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/force-policy/ForcePolicy"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Margolis, G. B., Wang, M., Fey, N., & Agrawal, P.",
-          "title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2510.17792"
-            },
-            {
-              "label": "Website",
-              "url": "https://gmargo11.github.io/softmimic/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/Improbable-AI/softmimic"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Zhi, P., Li, P., Yin, J., Jia, B., & Huang, S.",
-          "title": "Learning a Unified Policy for Position and Force Control in Legged Loco-Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2505.20829"
-            },
-            {
-              "label": "Website",
-              "url": "https://unified-force.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/unified-force/UniFP"
-            }
-          ]
-        },
-        {
-          "year": 2025,
-          "authors": "Chen, W., Xue, H., Wang, Y., Zhou, F., Lv, J., Jin, Y., Tang, S., Wen, C., & Lu, C.",
-          "title": "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy with Structural Slow-Fast Learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2512.10946"
-            },
-            {
-              "label": "Website",
-              "url": "https://implicit-rdp.github.io"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/Chen-Wendi/ImplicitRDP"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "Hou, Y., Liu, Z., Chi, C., Cousineau, E., Kuppuswamy, N., Feng, S., Burchfiel, B., & Song, S.",
-          "title": "Adaptive Compliance Policy: Learning Approximate Compliance for Diffusion Guided Control",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2410.09309"
-            },
-            {
-              "label": "Website",
-              "url": "https://adaptive-compliance.github.io/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/yifan-hou/adaptive_compliance_policy"
-            }
-          ]
-        },
-        {
-          "year": 2024,
-          "authors": "He, Z., Fang, H., Chen, J., Fang, H. S., & Lu, C.",
-          "title": "FoAR: Force-Aware Reactive Policy for Contact-Rich Robotic Manipulation",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2411.15753"
-            },
-            {
-              "label": "Website",
-              "url": "https://tonyfang.net/FoAR/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/Alan-Heoooh/FoAR"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Cool Idea",
-      "papers": [
-        {
-          "year": 2023,
-          "authors": "Zakka, K., Wu, P., Smith, L., Gileadi, N., Howell, T., Peng, X. B., ... & Abbeel, P.",
-          "title": "Robopianist: Dexterous piano playing with deep reinforcement learning",
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2304.04150"
-            },
-            {
-              "label": "Website",
-              "url": "https://kzakka.com/robopianist/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/google-research/robopianist"
-            }
-          ]
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "year": 2026,
+    "authors": "Han, B., & Deng, J.",
+    "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.20202"
+      },
+      {
+        "label": "Website",
+        "url": "https://beininghan.github.io/DAPPT-web/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/princeton-vl/DAPPT"
+      }
+    ],
+    "tldr": "Trains dexterous tool-use skills on non-rigid materials (sand scooping, play-dough rod-rolling and four other tasks) using rigid-body simulation only, and transfers them zero-shot to a real 19-DoF hand-arm system; selecting the best domain parameters improves task metrics by 1.5-3.8x.",
+    "insight": "Instead of simulating sand or dough, the policy tracks procedurally generated tool trajectories and takes the parameters of the trajectory as an input, so one policy covers a family of behaviors. Which behavior suits the real material is then found by a cheap search over a few parameters after training, not by more RL."
+  },
+  {
+    "year": 2026,
+    "authors": "Yan, Q., Liu, Y., Sharma, A., Qi, H., Shi, G., & Liu, C. K.",
+    "title": "SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.10410"
+      },
+      {
+        "label": "Website",
+        "url": "https://simduoreal.github.io/"
+      }
+    ],
+    "tldr": "Trains one bimanual arm-hand policy that moves objects to goal poses, with pickup, regrasping, in-hand adjustment and handover emerging from a single object-centric reward; on real hardware it succeeds in 61 of 80 trials (76.3%) across four tasks with unseen objects.",
+    "insight": "Coordination is shaped by the training environments, not by extra reward terms: goal sampling and per-hand workspace limits make handover the only way to reach some goals. Experts trained this way are refined on each other's transition states and distilled into one policy."
+  },
+  {
+    "year": 2026,
+    "authors": "Kedia, K., Lum, T. G. W., Bohg, J., & Liu, C. K.",
+    "title": "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.16863"
+      },
+      {
+        "label": "Website",
+        "url": "https://simtoolreal.github.io/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/tylerlum/simtoolreal"
+      }
+    ],
+    "tldr": "Trains a single RL policy in simulation to move procedurally generated tool-like objects to random goal poses, then uses it zero-shot for real tool use by following tool pose trajectories from human videos; it outperforms retargeting and fixed-grasp methods by 37% and matches specialist RL policies.",
+    "insight": "Framing tool use as moving the tool through a sequence of goal poses removes per-task reward design, and learning to reach arbitrary poses already induces grasping, in-hand reorientation and stable holding. Conditioning on the 6D pose and a coarse grasp bounding box, not on images, sidesteps the visual sim-to-real gap."
+  },
+  {
+    "year": 2025,
+    "authors": "Singh, R., Van Wyk, K., Abbeel, P., Malik, J., Ratliff, N., & Handa, A.",
+    "title": "End-to-end RL Improves Dexterous Grasping Policies",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.16434"
+      },
+      {
+        "label": "Website",
+        "url": "https://e2e4robotics.com/"
+      }
+    ],
+    "tldr": "Trains depth-based dexterous grasping policies for a Kuka-Allegro arm-hand end to end with RL by running the simulator and PPO on separate GPUs, which doubles the number of environments on the same four-GPU node, and improves on the previous state-of-the-art vision-based results in the real world.",
+    "insight": "A state-based teacher sees things a camera cannot, so a vision student cannot fully imitate it; a depth teacher distilled into stereo RGB has no such observability gap and did better in simulation and reality. GPU memory, and so batch size, is the bottleneck for vision-based RL, and the larger batch also improved real-world performance."
+  },
+  {
+    "year": 2025,
+    "authors": "Lum, T. G. W., Lee, O. Y., Liu, C. K., & Bohg, J.",
+    "title": "Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2504.12609"
+      },
+      {
+        "label": "Website",
+        "url": "https://human2sim2robot.github.io/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/tylerlum/human2sim2robot"
+      }
+    ],
+    "tldr": "Human2Sim2Robot learns dexterous manipulation policies with RL in simulation from one RGB-D video of a human doing the task and transfers them zero-shot to a real robot, outperforming object-aware replay by over 55% and imitation learning by over 68%.",
+    "insight": "The video specifies the task but supplies no actions: only the object pose trajectory (an object-centric, embodiment-agnostic reward) and one pre-manipulation hand pose (to initialize and guide exploration) are extracted. RL then finds motions that suit the robot's own hand, so accurate human hand tracking and retargeting are not needed."
+  },
+  {
+    "year": 2025,
+    "authors": "Maddukuri, A., Jiang, Z., Chen, L. Y., Nasiriany, S., Xie, Y., Fang, Y., ... & Zhu, Y.",
+    "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2503.24361"
+      },
+      {
+        "label": "Website",
+        "url": "https://co-training.github.io/"
+      }
+    ],
+    "tldr": "A systematic study of training vision-based manipulation policies on a mixture of simulation and real-world data, on a robot arm and a humanoid, showing that simulation data improves real-world task performance by an average of 38%.",
+    "insight": "Co-training needs much less sim-real alignment than sim-to-real transfer: simulation data helps even when it differs notably from the real setup, and diverse simulation data improves generalization to unseen real scenarios. The recipe is to use far more simulation data than real data and to tune the co-training ratio."
+  },
+  {
+    "year": 2025,
+    "authors": "Lin, T., Sachdev, K., Fan, L., Malik, J., & Zhu, Y.",
+    "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.20396"
+      },
+      {
+        "label": "Website",
+        "url": "https://toruowo.github.io/recipe/"
+      }
+    ],
+    "tldr": "A sim-to-real RL recipe that trains a humanoid with multi-fingered hands on three vision-based tasks (grasp-and-reach, box lift and bimanual handover), reporting 90% success on seen objects and 60 to 80% on novel objects.",
+    "insight": "There is no single trick; four parts each remove one blocker: automated real-to-sim tuning from less than four minutes of real data, a reward based on contact and object goals for bimanual coordination, per-task RL distilled into one generalist policy, and an object representation that mixes low- and high-dimensional features."
+  },
+  {
+    "year": 2024,
+    "authors": "Singh, R., Allshire, A., Handa, A., Ratliff, N., & Van Wyk, K.",
+    "title": "DextrAH-RGB: Visuomotor Policies to Grasp Anything with Dexterous Hands",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2412.01791"
+      },
+      {
+        "label": "Website",
+        "url": "https://dextrah-rgb.github.io/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NVlabs/Dex"
+      }
+    ],
+    "tldr": "Grasps diverse objects with an arm-hand system end to end from stereo RGB images, trained entirely in simulation; in the real world it is competitive with depth-based policies and generalizes to unseen geometry, texture and lighting.",
+    "insight": "A privileged teacher is trained with RL on top of a geometric fabric controller and distilled into an RGB student using photorealistic tiled rendering with randomized backgrounds, materials and textures. The authors state it is the first robust sim-to-real transfer of an end-to-end RGB policy for a task this dynamic and contact-rich."
+  },
+  {
+    "year": 2024,
+    "authors": "Lum, T. G. W., Matak, M., Makoviychuk, V., Handa, A., Allshire, A., Hermans, T., Ratliff, N. D., & Van Wyk, K.",
+    "title": "DextrAH-G: Pixels-to-Action Dexterous Arm-Hand Grasping with Geometric Fabrics",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2407.02274"
+      },
+      {
+        "label": "Website",
+        "url": "https://sites.google.com/view/dextrah-g"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NVlabs/Dex"
+      }
+    ],
+    "tldr": "A depth-based grasping policy trained entirely in simulation that lets a 23-motor arm-hand robot grasp and transport a large variety of objects safely, continuously and at high speed, with zero-shot transfer to the real robot.",
+    "insight": "The RL policy does not command joints directly; it acts on a geometric fabric controller that already avoids collisions and respects joint constraints, so fast behavior stays safe on hardware and the policy has less to discover. A privileged teacher is then distilled into a depth student that also predicts the object position."
+  },
+  {
+    "year": 2024,
+    "authors": "Van Wyk, K., Handa, A., Makoviychuk, V., Guo, Y., Allshire, A., & Ratliff, N. D.",
+    "title": "Geometric Fabrics: a Safe Guiding Medium for Policy Learning",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2405.02250"
+      }
+    ],
+    "tldr": "Proposes training RL policies on top of geometric fabrics, a layer of artificial second-order dynamics, and demonstrates it on in-hand cube reorientation with a highly actuated robot hand, where it rotates the cube faster in the real world than the DeXtreme policies.",
+    "insight": "Joint PD or operational-space control only gives straight-line motion toward a target and leaves safety to the policy; a fabric puts joint limits, acceleration and jerk constraints and contact-seeking finger paths into the controller. The policy can then output bang-bang-like actions that are still safe on a real robot, and reward design gets simpler."
+  },
+  {
+    "year": 2023,
+    "authors": "Handa, A., Allshire, A., Makoviychuk, V., Petrenko, A., Singh, R., Liu, J., ... & State, G.",
+    "title": "DeXtreme: Transfer of Agile In-hand Manipulation from Simulation to Reality",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2210.13702"
+      },
+      {
+        "label": "Website",
+        "url": "https://dextreme.org/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/isaac-sim/IsaacGymEnvs"
+      }
+    ],
+    "tldr": "Transfers in-hand cube reorientation from Isaac Gym to a real Allegro Hand using three RGB cameras for pose estimation, outperforming the best prior vision-based policies on the task and staying competitive with policies that use motion capture.",
+    "insight": "Robustness comes from randomization at scale: a vectorized automatic domain randomization keeps widening the randomization ranges while the policy still performs, and the pose estimator is trained entirely in simulation. It showed that this result is reachable with an affordable hand, off-the-shelf cameras and 8 GPUs."
+  },
+  {
+    "year": 2023,
+    "authors": "Huang, B., Chen, Y., Wang, T., Qin, Y., Yang, Y., Atanasov, N., & Wang, X.",
+    "title": "Dynamic handover: Throw and catch with bimanual hands",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/pdf/2309.05655"
+      },
+      {
+        "label": "Website",
+        "url": "https://binghao-huang.github.io/dynamic_handover/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/cypypccpy/dynamic_handover"
+      }
+    ],
+    "tldr": "Trains two Allegro hands on xArm arms to throw an object with one hand and catch it with the other, using multi-agent RL in simulation and sim-to-real transfer, and shows significant improvements over baselines on multiple real objects.",
+    "insight": "The catcher should not trust the planned throw target, because real throws deviate from simulation: a learned model predicts where the object is actually heading and the catch policy conditions on that prediction in closed loop. Treating each hand as its own agent with partial observations also made the policies more robust in transfer."
+  },
+  {
+    "year": 2023,
+    "authors": "Chen, T., Tippur, M., Wu, S., Kumar, V., Adelson, E., & Agrawal, P.",
+    "title": "Visual dexterity: In-hand reorientation of novel and complex object shapes",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2211.11744"
+      },
+      {
+        "label": "Website",
+        "url": "https://taochenshh.github.io/projects/visual-dexterity"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Improbable-AI/dexenv"
+      }
+    ],
+    "tldr": "A controller trained with RL in simulation that reorients new and complex object shapes by any rotation in real time from a single commodity depth camera, including in the air with a downward-facing hand, with a median reorientation time close to seven seconds.",
+    "insight": "A teacher with full state is distilled into a student that maps point clouds straight to actions, which avoids defining poses or keypoints per object and so generalizes to new shapes. Training the student on synthetic point clouds first and fine-tuning on rendered ones made training time practical; the authors are open about the limits (a held-out duck-shaped object was dropped in 56 percent of the trials)."
+  },
+  {
+    "year": 2023,
+    "authors": "Petrenko, A., Allshire, A., State, G., Handa, A., & Makoviychuk, V.",
+    "title": "DexPBT: Scaling up Dexterous Manipulation for Hand-Arm Systems with Population Based Training",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2305.12127"
+      },
+      {
+        "label": "Website",
+        "url": "https://sites.google.com/view/dexpbt"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/isaac-sim/IsaacGymEnvs"
+      }
+    ],
+    "tldr": "Trains simulated one- and two-arm Kuka-Allegro systems (up to 46 degrees of freedom) in Isaac Gym to regrasp, throw and reorient objects, using decentralized population-based training on top of PPO; all results are in simulation.",
+    "insight": "The bottleneck in these tasks is exploration and run-to-run variance: with equal compute, a population-based outer loop that also tunes hyperparameters and reward settings beat the best of 8 independent PPO runs in all scenarios. A meta-objective on the sparse task outcome lets the outer loop tune the dense reward automatically."
+  },
+  {
+    "year": 2022,
+    "authors": "Allshire, A., Mittal, M., Lodaya, V., Makoviychuk, V., Makoviichuk, D., Widmaier, F., ... & Garg, A.",
+    "title": "Transferring Dexterous Manipulation from GPU Simulation to a Remote Real-World TriFinger",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2108.09779"
+      },
+      {
+        "label": "Website",
+        "url": "https://s2r2-ig.github.io/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/pairlab/leibnizgym"
+      }
+    ],
+    "tldr": "Trains a policy in Isaac Gym to move a cube to an arbitrary 6-DoF pose with three fingers and deploys it on a remote real TriFinger robot, reaching an 83% success rate.",
+    "insight": "Representing the object pose as keypoints, not position plus quaternion, in both the observations and the reward makes 6-DoF reposing easier to learn and transfers better. Together with domain randomization this was enough to transfer to a robot the authors had no physical access to."
+  }
+]
