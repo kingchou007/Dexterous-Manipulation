@@ -116,7 +116,7 @@ def main():
             if isinstance(loaded.get(name), dict):
                 previous[name].update(loaded[name])
 
-    papers = [p for c in json.loads(DATA.read_text(encoding="utf-8"))["categories"] for p in c["papers"]]
+    papers = json.loads(DATA.read_text(encoding="utf-8"))
     repos = sorted({k for p in papers for l in p.get("links", []) if (k := repo_key(l.get("url", "")))})
     keys = sorted({k for p in papers if (k := paper_key(p))})
 

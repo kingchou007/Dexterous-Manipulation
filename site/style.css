@@ -86,38 +86,14 @@ h1 { margin: 0; font-size: 20px; line-height: 1.25; }
 }
 .search input::placeholder { color: var(--muted); }
 
-.nav { margin-top: 16px; }
-
-.nav a {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
-  padding: 3px 0;
-  color: var(--ink);
-  font-size: 14px;
-}
-.nav a[aria-current="true"] { font-weight: 600; }
-.nav a[data-empty="true"] { color: var(--muted); }
-.nav .count { font-size: 12px; font-weight: 400; color: var(--muted); }
-
 .source { margin-top: 16px; }
 
-/* ---------- sections and entries ---------- */
-
-.cat { scroll-margin-top: 16px; }
-.cat + .cat { margin-top: 32px; }
-.cat[hidden] { display: none; }
-
-.cat h2 {
-  display: flex; align-items: baseline; gap: 8px;
-  margin: 0;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--rule);
-  font-size: 17px;
-}
-.cat h2 .count { font-size: 12px; font-weight: 400; color: var(--muted); }
+/* ---------- entries ---------- */
 
 .papers { list-style: none; margin: 0; padding: 0; }
 
 .paper { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.paper:first-child { padding-top: 0; }
 .paper[hidden] { display: none; }
 
 .title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
@@ -125,6 +101,9 @@ h1 { margin: 0; font-size: 20px; line-height: 1.25; }
 .meta { margin: 1px 0 0; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
 
 .links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 2px 0 0; padding: 0; list-style: none; font-size: 13px; }
+
+.note { margin: 4px 0 0; font-size: 13px; overflow-wrap: anywhere; }
+.note b { font-weight: 600; }
 
 .stat { color: var(--muted); font-variant-numeric: tabular-nums; }
 
@@ -138,9 +117,6 @@ mark { background: var(--mark); color: inherit; }
   .page { display: block; padding: 0 16px; }
 
   .side { position: static; max-height: none; overflow: visible; padding: 20px 0 0; }
-
-  .nav { display: flex; flex-wrap: wrap; gap: 2px 14px; }
-  .nav a { gap: 4px; padding: 4px 0; }
 
   .source { display: none; }
 
